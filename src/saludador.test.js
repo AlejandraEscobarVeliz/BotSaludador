@@ -59,3 +59,24 @@ describe('Saludar por genero', () => {
     expect(saludarPorGenero('Alex', 'otro')).toEqual('hola Alex');
   });
 });
+
+// ============================================================
+// COMMIT 5: test: saludar por edad
+// ============================================================
+describe('Saludar por edad', () => {
+  it('deberia usar Sr. si es masculino y mayor de 30', () => {
+    expect(saludarPorEdad('Carlos', 'masculino', 35)).toEqual('hola Sr. Carlos');
+  });
+
+  it('deberia usar Sra. si es femenino y mayor de 30', () => {
+    expect(saludarPorEdad('Maria', 'femenino', 40)).toEqual('hola Sra. Maria');
+  });
+
+  it('deberia no usar tratamiento si tiene 30 o menos', () => {
+    expect(saludarPorEdad('Juan', 'masculino', 25)).toEqual('hola Juan');
+  });
+
+  it('deberia no usar tratamiento si tiene exactamente 30', () => {
+    expect(saludarPorEdad('Ana', 'femenino', 30)).toEqual('hola Ana');
+  });
+});
