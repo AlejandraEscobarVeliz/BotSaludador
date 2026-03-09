@@ -22,5 +22,13 @@
     "timestamp": 1773047927788,
     "success": true,
     "testId": 0
+  },
+  {
+    "numPassedTests": 11,
+    "failedTests": 0,
+    "numTotalTests": 11,
+    "timestamp": 1773048155091,
+    "success": true,
+    "testId": 0
   }
 ]

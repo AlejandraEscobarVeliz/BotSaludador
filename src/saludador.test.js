@@ -42,3 +42,20 @@ describe('Saludar por hora', () => {
     expect(saludarPorHora(3)).toEqual('buenas noches');
   });
 });
+
+// ============================================================
+// COMMIT 4: test: saludar por genero
+// ============================================================
+describe('Saludar por genero', () => {
+  it('deberia saludar con Sr. si es masculino', () => {
+    expect(saludarPorGenero('Carlos', 'masculino')).toEqual('hola Sr. Carlos');
+  });
+
+  it('deberia saludar con Sra. si es femenino', () => {
+    expect(saludarPorGenero('Maria', 'femenino')).toEqual('hola Sra. Maria');
+  });
+
+  it('deberia saludar sin tratamiento si el genero es otro', () => {
+    expect(saludarPorGenero('Alex', 'otro')).toEqual('hola Alex');
+  });
+});
