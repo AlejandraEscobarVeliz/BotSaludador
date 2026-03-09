@@ -21,3 +21,24 @@ describe('Saludar por nombre', () => {
     expect(saludarPorNombre('Maria')).toEqual('hola Maria');
   });
 });
+
+// ============================================================
+// COMMIT 3: test: saludar de acuerdo a la hora
+// ============================================================
+describe('Saludar por hora', () => {
+  it('deberia decir buenos dias entre las 6 y 11', () => {
+    expect(saludarPorHora(8)).toEqual('buenos dias');
+  });
+
+  it('deberia decir buenas tardes entre las 12 y 18', () => {
+    expect(saludarPorHora(15)).toEqual('buenas tardes');
+  });
+
+  it('deberia decir buenas noches despues de las 19', () => {
+    expect(saludarPorHora(21)).toEqual('buenas noches');
+  });
+
+  it('deberia decir buenas noches antes de las 6', () => {
+    expect(saludarPorHora(3)).toEqual('buenas noches');
+  });
+});
