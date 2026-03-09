@@ -55,8 +55,8 @@ function saludarPorEdad(nombre, genero, edad) {
 // ============================================================
 // FUNCIONALIDAD 6 y 7: Saludar en español e inglés
 // ============================================================
-function saludarCompleto(nombre, genero, edad, idioma) {
-  const hora = new Date().getHours();
+function saludarCompleto(nombre, genero, edad, idioma, hora) {
+  const horaActual = (hora !== undefined) ? hora : new Date().getHours();
   let saludo;
   let tratamiento = '';
 
@@ -69,17 +69,17 @@ function saludarCompleto(nombre, genero, edad, idioma) {
   }
 
   if (idioma === 'ingles') {
-    if (hora >= 6 && hora < 12) {
+    if (horaActual >= 6 && horaActual < 12) {
       saludo = 'Good morning';
-    } else if (hora >= 12 && hora < 19) {
+    } else if (horaActual >= 12 && horaActual < 19) {
       saludo = 'Good afternoon';
     } else {
       saludo = 'Good evening';
     }
   } else {
-    if (hora >= 6 && hora < 12) {
+    if (horaActual >= 6 && horaActual < 12) {
       saludo = 'Buenos dias';
-    } else if (hora >= 12 && hora < 19) {
+    } else if (horaActual >= 12 && horaActual < 19) {
       saludo = 'Buenas tardes';
     } else {
       saludo = 'Buenas noches';

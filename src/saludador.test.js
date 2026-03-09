@@ -80,3 +80,55 @@ describe('Saludar por edad', () => {
     expect(saludarPorEdad('Ana', 'femenino', 30)).toEqual('hola Ana');
   });
 });
+
+// ============================================================
+// COMMIT 6: test: saludar en español (completo)
+// Se pasa hora=8 para simular la mañana de forma controlada
+// ============================================================
+describe('Saludar completo en espanol', () => {
+  it('deberia saludar con buenos dias en espanol en la mañana', () => {
+    const resultado = saludarCompleto('Carlos', 'masculino', 35, 'espanol', 8);
+    expect(resultado).toEqual('Buenos dias Sr. Carlos');
+  });
+
+  it('deberia saludar con buenas tardes en espanol en la tarde', () => {
+    const resultado = saludarCompleto('Carlos', 'masculino', 35, 'espanol', 15);
+    expect(resultado).toEqual('Buenas tardes Sr. Carlos');
+  });
+
+  it('deberia saludar con buenas noches en espanol en la noche', () => {
+    const resultado = saludarCompleto('Maria', 'femenino', 40, 'espanol', 21);
+    expect(resultado).toEqual('Buenas noches Sra. Maria');
+  });
+
+  it('deberia saludar sin tratamiento a persona joven en espanol', () => {
+    const resultado = saludarCompleto('Ana', 'femenino', 20, 'espanol', 10);
+    expect(resultado).toEqual('Buenos dias Ana');
+  });
+});
+
+// ============================================================
+// COMMIT 7: test: saludar en inglés (completo)
+// ============================================================
+describe('Saludar completo en ingles', () => {
+  it('deberia saludar con Good morning en ingles en la mañana', () => {
+    const resultado = saludarCompleto('Carlos', 'masculino', 35, 'ingles', 8);
+    expect(resultado).toEqual('Good morning Mr. Carlos');
+  });
+
+  it('deberia saludar con Good afternoon en ingles en la tarde', () => {
+    const resultado = saludarCompleto('Carlos', 'masculino', 35, 'ingles', 15);
+    expect(resultado).toEqual('Good afternoon Mr. Carlos');
+  });
+
+  it('deberia saludar con Mrs. a una mujer en ingles en la noche', () => {
+    const resultado = saludarCompleto('Maria', 'femenino', 40, 'ingles', 21);
+    expect(resultado).toEqual('Good evening Mrs. Maria');
+  });
+
+  it('deberia saludar sin tratamiento a persona joven en ingles', () => {
+    const resultado = saludarCompleto('Ana', 'femenino', 20, 'ingles', 10);
+    expect(resultado).toEqual('Good morning Ana');
+  });
+});
+
