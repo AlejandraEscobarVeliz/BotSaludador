@@ -8,3 +8,16 @@ describe('Saludar con hola', () => {
     expect(saludar()).toEqual('hola');
   });
 });
+
+// ============================================================
+// COMMIT 2: test: saludar por nombre
+// ============================================================
+describe('Saludar por nombre', () => {
+  it('deberia saludar con el nombre dado', () => {
+    expect(saludarPorNombre('Carlos')).toEqual('hola Carlos');
+  });
+
+  it('deberia saludar con otro nombre', () => {
+    expect(saludarPorNombre('Maria')).toEqual('hola Maria');
+  });
+});
